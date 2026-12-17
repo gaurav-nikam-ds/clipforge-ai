@@ -1,5 +1,7 @@
 # ClipForge AI Studio
 
+**Reviewer summary:** Additional software-development work sample demonstrating browser media controls, caption workflow, optional local transcription and a separate Python MVP. Source-level implementation and smoke tests are not evidence of production-quality real-media export.
+
 ClipForge AI is a browser-first video editing and captioning prototype. It has two separate entry points:
 
 - **Browser editor:** `index.html`, `styles.css`, `app.js`, `editor-upgrade.js` — the main creator workspace.
@@ -93,3 +95,6 @@ The browser editor does not currently upload media to a ClipForge backend. Brows
 ## Licensing
 
 Review dependency licences and all media assets before selecting a project licence. No proprietary Captik assets or licensed sound library are included.
+
+
+[Author profile](https://github.com/gaurav-nikam-ds)
